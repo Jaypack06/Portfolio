@@ -78,12 +78,67 @@
             <span class="hero-badge">Projects</span>
             <h1 class="section-title">Things I've built.</h1>
             <p class="section-lead">A closer look at each project: what it is, how it works, and more photos.</p>
-            <div class="jump"><a href="#home-lab">Home Lab</a><a href="#research-assistant">Research Assistant</a><a href="#capstone">Web Design Capstone</a></div>
+            <div class="jump"><a href="#research-assistant">Research Assistant</a><a href="#home-lab">Home Lab</a><a href="#capstone">Web Design Capstone</a></div>
         </header>
+
+        <article class="case featured" id="research-assistant">
+            <div class="case-top reveal">
+                <span class="feat-badge">&#9733; Featured project</span>
+                <h2 class="case-title">Research Assistant</h2>
+                <p class="case-kicker">An active learning pipeline for 2D computer vision, built end to end.</p>
+                <div class="tags"><span class="tag">Computer vision</span><span class="tag">Active learning</span><span class="tag">Segmentation</span><span class="tag">Data pipeline</span><span class="tag">Research</span></div>
+            </div>
+            <img class="case-img reveal" src="project2.jpg" alt="Research Assistant">
+
+            <div class="bento">
+                <div class="card card-wide reveal">
+                    <h3>Overview</h3>
+                    <p>As a research assistant I built an active learning pipeline for 2D computer vision. It covers the whole workflow, from collecting data to exporting the data and segmentations the research needed.</p>
+                    <p>Active learning keeps labeling effort focused: instead of annotating everything, the model helps decide which images are most worth labeling next.</p>
+                </div>
+                <aside class="card reveal">
+                    <h3>At a glance</h3>
+                    <dl><div><dt>Type</dt><dd>Research</dd></div><div><dt>Role</dt><dd>Research assistant</dd></div><div><dt>Focus</dt><dd>2D computer vision</dd></div><div><dt>Approach</dt><dd>Active learning</dd></div></dl>
+                </aside>
+                <div class="card reveal">
+                    <h3>The problem</h3>
+                    <p>Training a computer vision model takes a lot of labeled images, and labeling segmentations by hand is slow. The pipeline had to make the most of every image a person labels.</p>
+                </div>
+                <div class="card reveal">
+                    <h3>My role</h3>
+                    <p>I built the pipeline end to end: collecting the data, running the active learning loop, and exporting the data and segmentations for the research.</p>
+                </div>
+                <div class="card reveal">
+                    <h3>Highlights</h3>
+                    <ul><li>End-to-end pipeline, from raw data to export</li><li>Active learning to reduce labeling work</li><li>2D segmentation output ready for research use</li></ul>
+                </div>
+            </div>
+
+            <div class="pipeline reveal">
+                <h3>The pipeline, step by step</h3>
+                <ol class="stages"><li><strong>Collect</strong><span>Gather and organize the raw 2D image data.</span></li><li><strong>Choose</strong><span>Active learning picks the images most worth labeling next.</span></li><li><strong>Segment</strong><span>Label those images and feed them back to the model.</span></li><li><strong>Export</strong><span>Package the data and segmentations the research needs.</span></li></ol>
+            </div>
+
+            <!-- EDIT: replace these with the actual languages, libraries and tools you used -->
+            <div class="card skills reveal">
+                <h3>Skills and tech</h3>
+                <div class="tags left"><span class="tag">Computer vision</span><span class="tag">Active learning</span><span class="tag">Image segmentation</span><span class="tag">Data pipeline</span><span class="tag">Dataset management</span><span class="tag">Research workflow</span></div>
+            </div>
+
+            <!-- More photos: add project2-2.jpg ... project2-7.jpg next to this file and they appear here automatically. -->
+            <div class="gallery-wrap reveal">
+                <h3>More from this project</h3>
+                <div class="gallery"><figure><img src="project2-2.jpg" alt="Research Assistant photo 2" onerror="removeShot(this)"></figure><figure><img src="project2-3.jpg" alt="Research Assistant photo 3" onerror="removeShot(this)"></figure><figure><img src="project2-4.jpg" alt="Research Assistant photo 4" onerror="removeShot(this)"></figure><figure><img src="project2-5.jpg" alt="Research Assistant photo 5" onerror="removeShot(this)"></figure><figure><img src="project2-6.jpg" alt="Research Assistant photo 6" onerror="removeShot(this)"></figure><figure><img src="project2-7.jpg" alt="Research Assistant photo 7" onerror="removeShot(this)"></figure></div>
+            </div>
+        </article>
+
+        <div class="more-head reveal">
+            <span class="hero-badge">More projects</span>
+        </div>
 
         <article class="case" id="home-lab">
             <div class="case-top reveal">
-                <span class="case-num">01</span>
+                <span class="case-num">02</span>
                 <h2 class="case-title">Home Lab</h2>
                 <p class="case-kicker">A small network I built and run myself, from the router up.</p>
                 <div class="tags"><span class="tag">Cisco</span><span class="tag">Subnetting</span><span class="tag">Ubuntu Server</span><span class="tag">Pi-hole</span><span class="tag">Self-hosting</span></div>
@@ -107,34 +162,6 @@
             <div class="gallery-wrap reveal">
                 <h3>More from this project</h3>
                 <div class="gallery"><figure><img src="project1-2.jpg" alt="Home Lab photo 2" onerror="removeShot(this)"></figure><figure><img src="project1-3.jpg" alt="Home Lab photo 3" onerror="removeShot(this)"></figure><figure><img src="project1-4.jpg" alt="Home Lab photo 4" onerror="removeShot(this)"></figure></div>
-            </div>
-        </article>
-        <article class="case" id="research-assistant">
-            <div class="case-top reveal">
-                <span class="case-num">02</span>
-                <h2 class="case-title">Research Assistant</h2>
-                <p class="case-kicker">An active learning pipeline for 2D computer vision.</p>
-                <div class="tags"><span class="tag">Computer vision</span><span class="tag">Active learning</span><span class="tag">Segmentation</span><span class="tag">Data pipeline</span><span class="tag">Research</span></div>
-            </div>
-            <img class="case-img reveal" src="project2.jpg" alt="Research Assistant">
-            <div class="case-grid">
-                <div class="case-main reveal">
-                    <h3>Overview</h3>
-                    <p>As a research assistant I built an active learning pipeline for 2D computer vision. It covers the whole workflow, from collecting data to exporting the data and segmentations the research needed.</p><p>Active learning keeps labeling effort focused: instead of annotating everything, the model helps decide which images are most worth labeling next.</p>
-                    <h3>How it works</h3>
-                    <ol class="steps"><li><strong>Collect</strong><span>Gather and organize the raw image data.</span></li><li><strong>Label and learn</strong><span>Segment images in an active learning loop.</span></li><li><strong>Export</strong><span>Package the data and segmentations for the research team.</span></li></ol>
-                </div>
-                <aside class="facts reveal">
-                    <h3>At a glance</h3>
-                    <dl><div><dt>Type</dt><dd>Research</dd></div><div><dt>Role</dt><dd>Research assistant</dd></div><div><dt>Focus</dt><dd>Computer vision</dd></div></dl>
-                    <h3>Highlights</h3>
-                    <ul><li>End-to-end pipeline, from raw data to export</li><li>Active learning to reduce labeling work</li><li>2D segmentation output ready for research use</li></ul>
-                </aside>
-            </div>
-            <!-- More photos: add project2-2.jpg, project2-3.jpg, project2-4.jpg next to this file and they appear here automatically. -->
-            <div class="gallery-wrap reveal">
-                <h3>More from this project</h3>
-                <div class="gallery"><figure><img src="project2-2.jpg" alt="Research Assistant photo 2" onerror="removeShot(this)"></figure><figure><img src="project2-3.jpg" alt="Research Assistant photo 3" onerror="removeShot(this)"></figure><figure><img src="project2-4.jpg" alt="Research Assistant photo 4" onerror="removeShot(this)"></figure></div>
             </div>
         </article>
         <article class="case" id="capstone">
