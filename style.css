@@ -1209,8 +1209,7 @@ a.project-box { color: inherit; text-decoration: none; }
     /* middle column is wider; no gap, so the middle card can overlap its neighbours */
     .project-container {
         grid-template-columns: 1fr 1.14fr 1fr;
-        gap: 0;
-        align-items: stretch;
+        gap: 25px;
     }
 
     /* side cards are inset top AND bottom, so they don't line up with the middle card */
